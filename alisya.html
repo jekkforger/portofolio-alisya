@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinkanindya Alisya Putri Sunarya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-rose-50/30 text-slate-800 antialiased selection:bg-rose-200 selection:text-rose-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-rose-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+            <!-- Teks nama -->
+            <a href="#" class="text-base sm:text-xl font-bold text-rose-600 tracking-tight leading-tight pr-4">
+                Pinkanindya Alisya Putri Sunarya.
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-rose-500 transition">Tentang</a>
+                <a href="#experience" class="hover:text-rose-500 transition">Pengalaman</a>
+                <a href="#skills" class="hover:text-rose-500 transition">Keahlian</a>
+                <a href="#contact" class="hover:text-rose-500 transition">Kontak</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-slate-600 focus:outline-none p-1 shrink-0" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-6 py-4 space-y-3 text-sm font-medium text-slate-600 shadow-lg">
+            <a href="#about" class="block hover:text-rose-500 transition py-1">Tentang</a>
+            <a href="#experience" class="block hover:text-rose-500 transition py-1">Pengalaman</a>
+            <a href="#skills" class="block hover:text-rose-500 transition py-1">Keahlian</a>
+            <a href="#contact" class="block hover:text-rose-500 transition py-1">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-28 sm:pt-36 pb-12 sm:pb-20 px-4 sm:px-6 max-w-5xl mx-auto flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
+        <div class="flex-1 text-center md:text-left">
+            <span class="inline-block py-1 px-3 rounded-full bg-rose-100 text-rose-600 text-xs font-semibold tracking-wide mb-4">
+                HR Enthusiast | Psychology Graduate
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-4 sm:mb-6">
+                Membangun Budaya Kerja yang <span class="text-rose-500">Positif & Produktif.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-600 mb-6 sm:mb-8 leading-relaxed max-w-2xl mx-auto md:mx-0">
+                Lulusan S1 Psikologi Universitas Gunadarma. Berpengalaman dalam menggunakan alat tes psikologi, observasi, dan wawancara. Saya sangat antusias mengaplikasikan pengetahuan saya untuk berkontribusi di bidang Human Resources. Tersertifikasi BNSP dalam Human Resource Management.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center md:justify-start w-full sm:w-auto">
+                <a href="#contact" class="w-full sm:w-auto bg-rose-500 hover:bg-rose-600 text-white px-6 py-3 rounded-lg font-medium transition shadow-lg shadow-rose-200 text-center">
+                    Hubungi Saya
+                </a>
+                <a href="CV Pinkanindya Alisya Putri Sunarya.pdf" download="CV_Pinkanindya.pdf" class="w-full sm:w-auto bg-white border border-rose-200 hover:border-rose-400 text-slate-700 px-6 py-3 rounded-lg font-medium transition text-center">
+                    Unduh CV
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 flex justify-center w-full">
+            <!-- Posisi potret diatur dengan object-[50%_70%] biar mukanya pas di tengah lingkaran -->
+            <img src="pinkan.jpeg" alt="HR Professional" class="w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 object-cover object-[50%_70%] rounded-full border-4 border-white shadow-xl shadow-rose-100">
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="py-12 sm:py-20 px-4 sm:px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center md:text-left mb-8 sm:mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">Pendidikan & Pengalaman</h2>
+                <p class="text-sm sm:text-base text-slate-500">Latar belakang akademik dan pengalaman kerja saya.</p>
+            </div>
+            
+            <div class="space-y-4 sm:space-y-6">
+                <!-- Card 1: Education -->
+                <div class="p-5 sm:p-6 rounded-2xl border border-rose-50 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-100/50 transition bg-rose-50/10">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4 gap-1 sm:gap-0">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-800">S1 Psikologi</h3>
+                            <p class="text-rose-500 font-medium text-xs sm:text-sm">Universitas Gunadarma</p>
+                        </div>
+                        <span class="text-xs sm:text-sm text-slate-400 bg-slate-100 px-3 py-1 rounded-full w-fit mt-1 sm:mt-0">2021 - 2025</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-600 text-xs sm:text-sm space-y-1.5 sm:space-y-2">
+                        <li>Lulus dengan prestasi akademik baik, memperoleh IPK 3.84.</li>
+                        <li>Aktif sebagai Koordinator Tingkat (Komting) / Ketua Mahasiswa selama masa perkuliahan.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Experience 1 -->
+                <div class="p-5 sm:p-6 rounded-2xl border border-rose-50 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-100/50 transition bg-rose-50/10">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4 gap-1 sm:gap-0">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-800">Asisten & Pengajar</h3>
+                            <p class="text-rose-500 font-medium text-xs sm:text-sm">Laboratorium Psikologi, Universitas Gunadarma</p>
+                        </div>
+                        <span class="text-xs sm:text-sm text-slate-400 bg-slate-100 px-3 py-1 rounded-full w-fit mt-1 sm:mt-0">2024</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-600 text-xs sm:text-sm space-y-1.5 sm:space-y-2">
+                        <li>Membantu dosen dalam pelatihan dan pengambilan data pribadi mahasiswa menggunakan alat tes psikologi (IST, APM, WAIS, BAUM, WARTEG, DAP).</li>
+                        <li>Memastikan kelengkapan alat tes psikologi dan membimbing mahasiswa dalam menyelesaikan tugas praktikum.</li>
+                        <li>Memeriksa laporan hasil kerja mahasiswa.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Experience 2 -->
+                <div class="p-5 sm:p-6 rounded-2xl border border-rose-50 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-100/50 transition bg-rose-50/10">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4 gap-1 sm:gap-0">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-800">Pengawas Tempat Pemungutan Suara (PTPS) - Part Time</h3>
+                            <p class="text-rose-500 font-medium text-xs sm:text-sm">Pemilihan Kepala Daerah (Pilkada) & Pemilihan Umum (Pemilu), KPU</p>
+                        </div>
+                        <span class="text-xs sm:text-sm text-slate-400 bg-slate-100 px-3 py-1 rounded-full w-fit mt-1 sm:mt-0">2024</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-600 text-xs sm:text-sm space-y-1.5 sm:space-y-2">
+                        <li>Mengawasi proses perhitungan suara, memastikan integritas dan keakuratan hasil.</li>
+                        <li>Melaporkan hasil perhitungan sesuai dengan prosedur yang ditetapkan.</li>
+                        <li>Menangani masalah teknis, konflik, serta insiden keamanan yang timbul di TPS.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-12 sm:py-20 px-4 sm:px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-8 sm:mb-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">Keahlian Utama</h2>
+            <p class="text-sm sm:text-base text-slate-500">Kompetensi teknis dan interpersonal yang saya miliki.</p>
+        </div>
+        
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Talent Sourcing (LinkedIn, Glints)</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Rekrutmen & Seleksi (BNSP Certified)</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Alat & Skoring Tes Psikologi</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Ms. Office & Canva</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Komunikasi & Kerjasama Tim</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Penyelesaian Masalah</span>
+            <span class="px-3 py-1.5 sm:px-4 sm:py-2 bg-white border border-rose-100 rounded-full text-slate-700 text-xs sm:text-sm font-medium shadow-sm">Berpikir Kritis & Adaptasi</span>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-slate-900 text-white py-10 sm:py-12 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Mari Berdiskusi!</h2>
+            <p class="text-xs sm:text-sm text-slate-400 mb-6 sm:mb-8 max-w-lg mx-auto">
+                Saya selalu terbuka untuk peluang karir dan diskusi menarik seputar HR. Jangan ragu untuk menyapa!
+            </p>
+            <div class="flex justify-center space-x-6 mb-8 text-sm sm:text-base">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pinkanindya.alisya@gmail.com" target="_blank" class="text-rose-400 hover:text-rose-300 transition">Email</a>
+                <a href="https://id.linkedin.com/in/pinkanindyaaps" target="_blank" class="text-rose-400 hover:text-rose-300 transition">LinkedIn</a>
+            </div>
+            <p class="text-slate-600 text-xs sm:text-sm">© 2026 Pinkanindya Alisya Putri Sunarya</p>
+        </div>
+    </footer>
+
+    <!-- Script Hamburger Menu Mobile -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu otomatis setelah klik link di mobile
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
